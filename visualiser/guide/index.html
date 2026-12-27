@@ -98,7 +98,8 @@
           <li>In the Visualiser, press <b>Start</b>, then click <b>Add to OBS</b> under the preview.</li>
           <li>If OBS has a password, a box appears. Copy the password from OBS (<b>Tools</b>, <b>WebSocket Server Settings</b>, <b>Show Connect Info</b>), paste it in and click <b>Add to OBS</b> again.</li>
         </ol>
-        <p>The Visualiser adds a <b>BeatVault Visualiser</b> Browser source to the scene that is on air, at your OBS canvas size. A tall OBS canvas gets the Vertical setup, a wide one the Landscape setup.</p>
+        <p>The Visualiser adds a <b>BeatVault Visualiser</b> Browser source to the scene that is on air. To use another scene, type its name in <b>Scene name</b> first. The tab you are on decides which setup is sent: <b>Landscape</b> or <b>Vertical</b>.</p>
+        <p>Adding to a vertical canvas in OBS may need Aitum Vertical, a free OBS plugin made by Aitum. The Visualiser shows a button for it if it's missing.</p>
       </div>
     </details>
     <details class="faq" id="stream-credit">
@@ -111,7 +112,7 @@
     <details class="faq" id="landscape-and-vertical">
       <summary>Landscape and Vertical canvases</summary>
       <div class="faq-a">
-        <p>The <b>Landscape</b> and <b>Vertical</b> tabs above the preview hold two setups: one for usual streams and screens, and one for TikTok, YouTube Shorts and Twitch vertical. Each has its own size and its own layer positions. Settings marked ⇅ are set separately for each canvas.</p>
+        <p>The <b>Landscape</b> and <b>Vertical</b> tabs above the preview hold two setups: one for usual streams and screens, and one for TikTok, YouTube Shorts and Twitch vertical. Each has its own size and its own layer positions. Sizes, amounts and positions are marked ⇅: changing one on Landscape leaves Vertical alone, and the other way round. Everything else, such as colours, fonts and speed, is shared by both.</p>
       </div>
     </details>
     <details class="faq" id="obs-and-streaming-apps">
@@ -130,57 +131,142 @@
   <section class="faq-group">
     <h2>Effects and colours</h2>
     <details class="faq" id="main-visualiser">
-      <summary>Main visualisers</summary>
+      <summary>Music visualisers</summary>
       <div class="faq-a">
-        <p>Pick the look that moves to the music from the <b>Main visualiser</b> list at the top of the left panel. Its own settings are underneath. To run more than one, click <b>+ Add another visualiser layer</b> under the settings. Each one you add has its own look, settings and layer, and a <b>Remove</b> button. Add as many as you like.</p>
+        <p>Pick the look that moves to the music from the <b>Music visualiser</b> list at the top of the left panel. Its settings are on the right, under <b>Your mix</b>: click its name to open them. To run more than one, pick another look and click <b>+ Add</b>. Each one has its own look, settings and layer.</p>
         <p><b>Fountain show</b> with the <b>Sparks</b> style can gather its sparks into a picture (a heart, a star, a music note and more). Pick <b>Mix</b> as the Spark picture to get a different picture at random each time.</p>
       </div>
     </details>
     <details class="faq" id="layers-and-designer">
-      <summary>Layers and placing things on the preview</summary>
+      <summary>Your mix: layers, Solo and placing things on the preview</summary>
       <div class="faq-a">
         <ul>
-          <li><b>Layers</b>: every visualiser and effect that is on shows in the Layers list. The top one draws over the rest. Click and hold a layer and drag it up or down to change the order, and set each layer's visibility, opacity (in 1% steps, shown on the preview as you drag) and blend mode.</li>
+          <li><b>Your mix</b>: every visualiser and effect you add shows here as a layer. Click its name to open its settings. The top one draws over the rest. Click and hold a layer and drag it up or down to change the order, and set each layer's visibility, opacity (in 1% steps, shown on the preview as you drag) and blend mode.</li>
+          <li><b>Solo</b>: shows one layer by itself in the preview while you set it up. Press it again to bring the rest back.</li>
           <li><b>On the preview</b>: click a layer on the preview to pick it, then drag it to move it or drag its handles to resize it. It snaps to the edges and centre lines, and <b>Fill screen</b> and <b>Centre</b> put it back quickly. Click anywhere outside the canvas to let go of it. Positions are kept separately for the Landscape and Vertical canvases.</li>
           <li><b>Turning a layer</b>: drag the round handle above the picked layer. It snaps every 45°; hold Shift for 15° steps. Double-click the handle or press <b>Straighten</b> to level it again.</li>
           <li><b>Glow past the edges</b>: a resized layer's glow, beams and sparkles can spill past its box. Tick <b>Crop to box</b> on its layer to cut everything off at the box's edges instead, for example for snow falling in from above.</li>
           <li><b>Zooming in</b>: hold Ctrl and turn the mouse wheel over the preview to zoom in round the pointer, or use the zoom bar at its bottom right (&minus;, +, and Fit to see the whole canvas again; Ctrl+0 does the same). When zoomed in, the mouse wheel moves up and down, Shift + wheel moves sideways, and you can drag with the middle mouse button or hold Space and drag. Zooming only changes the preview, not what OBS shows.</li>
-          <li><b>Undo and redo</b>: Ctrl+Z undoes your last change and Ctrl+Y (or Ctrl+Shift+Z) redoes it. The arrows at the top of Layers do the same.</li>
+          <li><b>Undo and redo</b>: Ctrl+Z undoes your last change and Ctrl+Y (or Ctrl+Shift+Z) redoes it. The arrows at the top of <b>Your mix</b> do the same.</li>
         </ul>
       </div>
     </details>
     <details class="faq" id="effects">
       <summary>Adding and layering effects</summary>
       <div class="faq-a">
-        <p>The effects list is on the left. Tick an effect to add it; tick several to layer them. Most effects show their own settings when ticked, such as size, speed, direction or colour.</p>
-        <p>Effects marked with * react to the music; the others move on their own.</p>
+        <p>The effects are on the left, in groups such as <b>Space and stages</b>, <b>Party lights</b>, <b>Festivals</b> and <b>Seasonal</b>. Open a group, or type in the search box, and tick an effect to add it to <b>Your mix</b> on the right. Tick several to layer them. Click an effect's name in <b>Your mix</b> for its settings, such as size, speed, direction or colour.</p>
+        <p>Effects marked with * can react to the music; the others move on their own. If an effect has a <b>Reactivity</b> setting, turn it up to make it move with the music.</p>
+      </div>
+    </details>
+    <details class="faq" id="cosmic-mainstage">
+      <summary>Cosmic Mainstage and the Drop button</summary>
+      <div class="faq-a">
+        <p>A 3D festival stage in space, with a crowd, lasers and spotlights. Choose the space background, the stage colours and how the camera moves. Press <b>Drop</b> above the preview, or the <b>D</b> key, to set off the big drop on every screen at once.</p>
+        <p>It asks more of your PC than the other effects. On <b>Auto</b> it adjusts itself; if it still isn't smooth, set <b>Quality</b> to <b>Low</b>.</p>
+      </div>
+    </details>
+    <details class="faq" id="lasers-and-spotlights">
+      <summary>Lasers and Spotlights</summary>
+      <div class="faq-a">
+        <p>Rows of lights to hang over a camera, a stream or any other effect. <b>Where</b> sets which edges they sit on, <b>Beam length</b> how far they shine, and <b>Spotlight width</b> or <b>Beam thickness</b> how wide the beams are. <b>Keep the middle clear</b> fades the beams away from the centre, for example over a face. Untick <b>Show the lamps and rig</b> to see only the light.</p>
+      </div>
+    </details>
+    <details class="faq" id="sky-effects">
+      <summary>Sky, Drifting Clouds, Shooting Stars and Fireflies</summary>
+      <div class="faq-a">
+        <ul>
+          <li><b>Sky</b>: a full background with a time of day (night, dusk, sunset, dawn or day) or your own two colours. Add a sun or a moon, and choose its size, glow and place. The stars twinkle as much or as little as you like.</li>
+          <li><b>Drifting Clouds</b>: soft clouds at the top of the sky, over the whole screen, or as low mist.</li>
+          <li><b>Shooting Stars</b>: set how often they appear and which way they fall, or turn on the shower for lots at once.</li>
+          <li><b>Fireflies</b>: one colour, two colours or a rainbow, with their own glow and blink speed.</li>
+        </ul>
+        <p>They work together: put Sky at the bottom of <b>Your mix</b> and the others above it.</p>
+      </div>
+    </details>
+    <details class="faq" id="smoke-clouds">
+      <summary>Smoke Clouds</summary>
+      <div class="faq-a">
+        <p>Flowing smoke in up to three colours. Pick a style:</p>
+        <ul>
+          <li><b>Ink smoke</b>: thick 3D smoke with two colours rolling through each other.</li>
+          <li><b>Fly through</b>: moves forward through the smoke towards a glow.</li>
+          <li><b>Billowing smoke</b>: big, soft, lit puffs.</li>
+          <li><b>Cosmic flow</b>: a glowing cloud, like a nebula.</li>
+        </ul>
+        <p>The direction can wander, swirl in place, go left, right, up or down, or stream out from or into the centre. Lower the background opacity to see other layers or your stream behind it.</p>
+        <p>If your PC struggles, set the quality to <b>Fast</b>.</p>
+      </div>
+    </details>
+    <details class="faq" id="particle-galaxy">
+      <summary>Particle Galaxy</summary>
+      <div class="faq-a">
+        <p>A 3D spiral galaxy made of thousands of stars. Choose the core, inner and outer colours, from 1 to 6 arms, and how tightly they twist. You can also set how fast it spins, how the view moves round it, and how far it tilts. If your PC struggles, lower the number of stars.</p>
+      </div>
+    </details>
+    <details class="faq" id="video-loop">
+      <summary>Video Loop: playing your own videos</summary>
+      <div class="faq-a">
+        <ol>
+          <li>Tick <b>Video Loop</b> in the effects list.</li>
+          <li>Click <b>Add a video</b> and choose a file. The Visualiser copies it into the <b>BeatVault Visualiser</b> folder inside your Windows Videos folder, and starts playing it.</li>
+          <li>To add several at once, click <b>Open videos folder</b>, copy your files in, then click <b>Refresh list</b>.</li>
+        </ol>
+        <ul>
+          <li><b>Smooth loop</b> fades the end of the video into its start, so it repeats without a jump. Set it to 0 if your video already loops cleanly.</li>
+          <li><b>Black background</b>: choose <b>Make see-through</b> for smoke, light or particle videos filmed on black, so they sit over your other layers.</li>
+          <li>You can also change the speed, tint, hue, brightness and contrast, or mirror the video. The video's sound is never played.</li>
+        </ul>
+        <p><b>Which videos work?</b> MP4 files in the H.264 format, and WebM files, work best. Some MP4 and MOV files from phones and cameras use HEVC or ProRes, which may not play. Convert those to H.264 MP4 first.</p>
+        <p>Looking for loops? <a href="https://www.pexels.com/videos/" target="_blank" rel="noopener">Pexels</a> and <a href="https://pixabay.com/videos/" target="_blank" rel="noopener">Pixabay</a> have free videos. Check the licence of any video before you use it on a stream.</p>
       </div>
     </details>
     <details class="faq" id="colours">
       <summary>Colours, the eyedropper and saved schemes</summary>
       <div class="faq-a">
         <ul>
-          <li><b>Main palette</b>: the colours for bass, mid, treble and peaks. Click a colour box to change it, and set its opacity in the colour window.</li>
+          <li><b>Colours</b>: under <b>Your mix</b>, open your music visualiser's settings, then <b>Colours</b>, for bass, mid, treble and peaks. Click a colour box to change it, and set its opacity in the colour window.</li>
           <li><b>Eyedropper</b>: in the colour window, use the eyedropper to copy a colour from anywhere on your screen, such as your logo.</li>
-          <li><b>Beat flash</b> adds a flash of colour on the beat. <b>Monochrome</b> turns everything black and white.</li>
-          <li><b>Saved colour schemes</b>: type a name and click <b>Save</b> to keep your colours, then pick it later to switch back. <b>Reset all colours</b> returns to the defaults.</li>
+          <li><b>Beat flash</b> adds a flash of colour on the beat. <b>Black and white</b> takes the colour out of everything. Both are under <b>Whole picture</b>.</li>
+          <li><b>Saved colour schemes</b>: type a name and click <b>Save</b> to keep your colours, then pick it later to switch back. <b>Reset colours</b> returns to the defaults.</li>
         </ul>
       </div>
     </details>
     <details class="faq" id="looks">
       <summary>Saving and sharing Looks</summary>
       <div class="faq-a">
-        <p>Open <b>Looks</b> on the left panel, type a name and click <b>Save</b>. A Look keeps everything: effects, settings, colours and both canvases. Pick it later to switch back. <b>Export</b> saves the chosen Look as a file to keep or share, and <b>Import</b> adds a Look from a file.</p>
+        <p>Open <b>Save or load a look</b> at the bottom of the left panel, type a name and click <b>Save</b>. A Look keeps everything: effects, settings, colours and both canvases. Pick it later to switch back. <b>Export</b> saves the chosen Look as a file to keep or share, and <b>Import</b> adds a Look from a file.</p>
       </div>
     </details>
   </section>
 
   <section class="faq-group">
-    <h2>Seasonal effects</h2>
+    <h2>Festivals and seasons</h2>
     <details class="faq" id="effect-packs">
-      <summary>Halloween, Infinite Loops, Winter Festive and Diwali Celebration</summary>
+      <summary>Which festivals and seasons are included?</summary>
       <div class="faq-a">
-        <p>The <b>Halloween</b>, <b>Infinite Loops</b>, <b>Winter Festive</b> and <b>Diwali Celebration</b> sets each have their own group in the effects list. From version 1.1.12 they all come with the Visualiser, during the free trial and after you buy it, with nothing extra to pay. Tick any of their effects to use them.</p>
+        <p>All of these come with the Visualiser, during the free trial and after you buy it, with nothing extra to pay:</p>
+        <ul>
+          <li><b>Festivals</b>: Diwali, Christmas and winter, Eid, Easter, Holi, Vaisakhi, Navratri, Hanukkah and Lunar New Year.</li>
+          <li><b>Seasonal</b>: Halloween, Valentine's Day and the New Year Countdown.</li>
+        </ul>
+        <p>The endless tunnels are in their own group, <b>Infinite Loops</b>.</p>
+      </div>
+    </details>
+    <details class="faq" id="greetings">
+      <summary>Adding a greeting and moving it</summary>
+      <div class="faq-a">
+        <ol>
+          <li>Open a festival effect under <b>Your mix</b> and pick a <b>Greeting</b>.</li>
+          <li>Choose the font, colour, size and glow. The fonts offered are the ones on your PC.</li>
+          <li>Use the arrows by <b>Move the greeting</b> to put it where you want. Hold an arrow to keep moving. The middle dot puts it back.</li>
+        </ol>
+        <p>Landscape and Vertical each remember their own place. The New Year Countdown has the same arrows, by <b>Move the writing</b>.</p>
+      </div>
+    </details>
+    <details class="faq" id="new-year-countdown">
+      <summary>New Year Countdown</summary>
+      <div class="faq-a">
+        <p>Pick a country and it counts down to midnight there, then celebrates with fireworks. The skyline is mirrored in the water below it: under <b>Reflected in the water</b>, tick which of your other layers show there too.</p>
       </div>
     </details>
   </section>
