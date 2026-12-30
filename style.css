@@ -56,6 +56,7 @@ a.tag{text-decoration:none}a.tag.live:hover{background:#12301f;border-color:#2f8
 .card .more{margin-top:auto;color:var(--accent);font-weight:600}
 .card.placeholder{border-style:dashed;background:transparent;justify-content:center;align-items:center;text-align:center;min-height:240px}
 .card.placeholder:hover{transform:none;border-color:var(--line)}
+@media(min-width:1020px){.card.placeholder{grid-column:1/-1;min-height:0;padding:22px}}
 
 /* feature section */
 .feature{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
