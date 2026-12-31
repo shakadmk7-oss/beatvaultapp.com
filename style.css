@@ -46,6 +46,7 @@ h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.03em;line-height:1.15;mar
 .card:hover{border-color:var(--accent);transform:translateY(-2px)}
 .card .icon{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center}
 .card .icon svg{width:28px;height:28px}
+.card .icon.app{background:none}.card .icon.app svg{width:52px;height:52px;display:block}
 .card h3{font-size:1.3rem;letter-spacing:-.02em}
 .card p{color:var(--muted)}
 .tags{display:flex;gap:8px;flex-wrap:wrap}
